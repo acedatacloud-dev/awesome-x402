@@ -141,7 +141,8 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 
 
 ### Security & Ops
-- [x402 Whitepaper – Security Section](https://www.x402.org/x402-whitepaper.pdf)
+
+- **[OLEG Verification & Security Audit API](https://x402.fored.id/)** — 16 pay-per-call DNS/TLS, X.509, HTTP security headers, AI-readiness, OpenAPI/JSON Schema linting, RDAP, email anti-spoofing, and npm/PyPI/GitHub supply-chain audit APIs over x402 v2 (Base USDC) with a remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) and 15 free sample tools. ([GitHub](https://github.com/foredstudio/oleg-x402-tools))- [x402 Whitepaper – Security Section](https://www.x402.org/x402-whitepaper.pdf)
 - [x402 FAQ – Security](https://docs.cdp.coinbase.com/x402/support/faq#security)
 - [Compliance-Aware Agentic Payments on Stablecoin Rails](https://arxiv.org/abs/2605.00071) - Research paper on policy and compliance guardrails for x402-style stablecoin payment authorization.
 
